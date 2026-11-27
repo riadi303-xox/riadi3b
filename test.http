@@ -1,0 +1,21 @@
+
+### 1. GET SEMUA INVENTARIS
+GET http://localhost:3000/api/inventaris
+
+###
+
+### 2. GET DETAIL BARANG ID 1
+GET http://localhost:3000/api/inventaris/1
+
+###
+
+### 3. POST TAMBAH BARANG
+POST http://localhost:3000/api/inventaris
+Content-Type: application/json
+
+{
+  "nama": "Komputer Acer",
+  "kategori": "Komputer",
+  "jumlah": 10,
+  "kondisi": "Baik"
+}

@@ -1,1 +1,4 @@
-# riadi3b
+```
+npm install
+npm run deploy
+```
